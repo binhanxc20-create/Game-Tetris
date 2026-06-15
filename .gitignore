@@ -1,0 +1,34 @@
+# Compiled Java
+*.class
+
+# Build output
+build/
+build_check/
+out/
+bin/
+target/
+
+# Archives / exports
+*.zip
+
+# IDE - VS Code / Eclipse / IntelliJ / NetBeans
+.vscode/
+.idea/
+*.iml
+*.iws
+.classpath
+.project
+.settings/
+nbproject/private/
+
+# Astah UML backups
+*.asta.bak
+*.juth
+
+# Logs
+*.log
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
